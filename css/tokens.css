@@ -1,0 +1,58 @@
+:root {
+  color-scheme: light;
+
+  /* paper + ink */
+  --paper: #f5f0e6;
+  --paper-hi: #fdfaf3;
+  --paper-lo: #ece4d4;
+  --ink: #191512;
+  --ink-soft: #3e372e;
+  --muted: #6e6456;
+  --faint: #958a79;
+
+  --rule: #d8cfbd;
+  --rule-strong: #b7ab96;
+
+  --accent: #bf431c;
+  --accent-deep: #96300f;
+  --accent-soft: #f2dcd0;
+  --olive: #5c6844;
+  --night: #1a1611;
+  --night-2: #241f18;
+
+  /* type */
+  --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --fs-hero: clamp(3.1rem, 8.6vw, 7.4rem);
+  --fs-display: clamp(2.5rem, 5.4vw, 4.6rem);
+  --fs-title: clamp(1.85rem, 3.4vw, 2.7rem);
+  --fs-lead: clamp(1.08rem, 1.6vw, 1.32rem);
+  --fs-body: 1rem;
+  --fs-sm: 0.9rem;
+  --fs-xs: 0.78rem;
+  --fs-label: 0.72rem;
+
+  /* layout */
+  --container: 1240px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-y: clamp(4.5rem, 9vw, 8.5rem);
+
+  /* misc */
+  --radius: 6px;
+  --radius-sm: 3px;
+  --shadow-paper: 0 1px 0 rgba(25, 21, 18, 0.04), 0 18px 40px -24px rgba(25, 21, 18, 0.35);
+  --shadow-phone: 0 40px 80px -32px rgba(25, 21, 18, 0.45), 0 8px 20px -8px rgba(25, 21, 18, 0.25);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --header-h: 72px;
+}
+
+@media (min-width: 900px) {
+  :root {
+    --header-h: 84px;
+  }
+}

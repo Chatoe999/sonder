@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sonder — Keep the thought. Lose the mess.</title>
+    <meta
+      name="description"
+      content="Sonder is a notebook for people who think in fragments. Write a line, save a link, record a voice note — then ask for it later and get the thread back."
+    />
+    <meta name="theme-color" content="#f5f0e6" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sonder — Keep the thought. Lose the mess." />
+    <meta
+      property="og:description"
+      content="A notebook for people who think in fragments. Ask your notes anything."
+    />
+    <!-- TODO: use the absolute URL of assets/og.png once the site is deployed -->
+    <meta property="og:image" content="assets/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="js/main.js" defer></script>
+    <script src="js/app-mock.js" defer></script>
+  </head>
+
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ============================ header ============================ -->
+    <header class="site-header" data-header>
+      <div class="container site-header__inner">
+        <a class="wordmark" href="#top" aria-label="Sonder — home">Sonder<span class="wordmark__mark">®</span></a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#app">The app</a>
+          <a href="#method">Method</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#pricing">Pricing</a>
+        </nav>
+
+        <div class="site-header__actions">
+          <a class="site-header__link" href="#pricing">Sign in</a>
+          <a class="btn btn--ink" href="#pricing">Get Sonder</a>
+          <button class="burger" type="button" data-burger aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+            <span class="burger__box" aria-hidden="true"><span></span><span></span></span>
+          </button>
+        </div>
+      </div>
+      <div class="progress" aria-hidden="true"><span data-progress></span></div>
+    </header>
+
+    <!-- ============================ mobile menu ============================ -->
+    <div class="menu" id="menu" data-menu inert>
+      <nav class="menu__nav" aria-label="Mobile">
+        <a href="#app">The app <span>01</span></a>
+        <a href="#method">Method <span>02</span></a>
+        <a href="#reviews">Reviews <span>03</span></a>
+        <a href="#pricing">Pricing <span>04</span></a>
+      </nav>
+      <div class="menu__actions">
+        <a class="btn btn--ink btn--lg btn--block" href="#pricing">Get Sonder</a>
+        <a class="btn btn--outline btn--lg btn--block" href="#pricing">Sign in</a>
+      </div>
+      <p class="menu__foot">Sonder Studio · a fictional product, built by hand</p>
+    </div>
+
+    <main id="main">
+      <!-- ============================ hero ============================ -->
+      <section class="hero" id="app">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow" data-reveal>A notebook for the AI age</p>
+
+            <h1 class="hero__title" data-reveal style="--reveal-delay: 60ms">
+              Keep the <span class="serif-italic">thought</span>.<br />
+              Lose the mess.<span class="hero__star" aria-hidden="true">✳</span>
+            </h1>
+
+            <p class="hero__lead" data-reveal style="--reveal-delay: 120ms">
+              Sonder is a notebook for people who think in fragments. Write a line, paste a link,
+              record a voice note — then <strong>ask for it</strong> a month later and get the
+              thread back.
+            </p>
+
+            <div class="hero__actions" data-reveal style="--reveal-delay: 180ms">
+              <div class="stores">
+                <a class="store" href="#pricing">
+                  <svg class="store__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <rect x="6.5" y="2.5" width="11" height="19" rx="2.5" />
+                    <path d="M10.5 5.5h3" stroke-linecap="round" />
+                    <path d="M10 18.5h4" stroke-linecap="round" />
+                  </svg>
+                  <span class="store__text">
+                    <span class="store__small">Download for</span>
+                    <span class="store__big">iPhone &amp; iPad</span>
+                  </span>
+                </a>
+                <a class="store" href="#pricing">
+                  <svg class="store__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M7.4 4.2 18.6 11c.7.4.7 1.6 0 2L7.4 19.8c-.7.4-1.6-.1-1.6-.9V5.1c0-.8.9-1.3 1.6-.9Z" />
+                  </svg>
+                  <span class="store__text">
+                    <span class="store__small">Get it on</span>
+                    <span class="store__big">Google Play</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <div class="hero__note" data-reveal style="--reveal-delay: 240ms">
+              <span class="hero__rating">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9 2.9-6Z" />
+                </svg>
+                4.9
+              </span>
+              <span>12,480 reviews</span>
+              <span aria-hidden="true">·</span>
+              <span>Free for 14 days</span>
+            </div>
+          </div>
+
+          <div class="hero__media" data-reveal style="--reveal-delay: 150ms">
+            <div class="phone-wrap">
+              <div class="phone" aria-hidden="true">
+                <div class="phone__screen">
+                  <div class="app-status">
+                    <span>9:41</span>
+                    <span class="app-status__icons"><i></i><i></i><i></i></span>
+                  </div>
+
+                  <div class="app">
+                    <div class="app__top">
+                      <span class="app__crumb">All notes / today</span>
+                      <span class="app__dot"></span>
+                    </div>
+
+                    <div class="app__note">
+                      <p class="app__date">Feb 14 · 09:41</p>
+                      <p class="app__title">On starting small</p>
+                      <div class="app__body">
+                        <p>
+                          The best ideas arrive as fragments. A line at a red light. A link you
+                          almost didn't save.
+                        </p>
+                        <p>
+                          Write it down before it asks to be
+                          <mark>understood</mark>. <span class="app__caret"></span>
+                        </p>
+                      </div>
+                      <div class="app__tags">
+                        <span>#attention</span>
+                        <span>#work</span>
+                        <span>+2</span>
+                      </div>
+
+                      <div class="app__links">
+                        <p class="app__links-label">Linked notes</p>
+                        <ul>
+                          <li><span class="app__link-dot"></span> The Shallows · p. 42 <time>Feb 02</time></li>
+                          <li><span class="app__link-dot"></span> Deep work, revisited <time>Jan 28</time></li>
+                          <li><span class="app__link-dot"></span> Reading list <time>Jan 19</time></li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div class="app__ask">
+                      <span class="app__spark">✳</span>
+                      <span class="app__ask-text" data-typewriter>Ask your notes anything…</span>
+                      <kbd>⌘K</kbd>
+                    </div>
+
+                    <div class="app__tabs">
+                      <span class="is-active">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                          <path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1v-9.5Z" />
+                        </svg>
+                        Notes
+                      </span>
+                      <span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                          <circle cx="11" cy="11" r="6.5" />
+                          <path d="m16 16 4 4" stroke-linecap="round" />
+                        </svg>
+                        Find
+                      </span>
+                      <span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                          <path d="M12 5v14M5 12h14" stroke-linecap="round" />
+                        </svg>
+                        New
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="margin-card margin-card--a">
+                <strong>Auto-linked</strong>
+                <em>“attention” now points to 3 older notes.</em>
+              </div>
+              <div class="margin-card margin-card--b">
+                <strong>Voice note · 0:42</strong>
+                Transcribed, searchable, still sounds like you.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ press ============================ -->
+      <div class="press">
+        <div class="container press__inner">
+          <p class="press__label">As read in</p>
+          <div class="press__list" aria-label="Publications that covered Sonder">
+            <span>The Margin</span>
+            <span>Signal Review</span>
+            <span>Paper &amp; Pixel</span>
+            <span>Field Notes</span>
+            <span>The Slow Web</span>
+            <span>Dense Quarterly</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============================ manifesto ============================ -->
+      <section class="manifesto">
+        <div class="container">
+          <div class="manifesto__grid">
+            <div class="manifesto__aside" data-reveal>
+              <p class="eyebrow">The premise</p>
+              <p>
+                We built Sonder because our best ideas kept dying in notes we never reopened.
+              </p>
+            </div>
+
+            <div data-reveal style="--reveal-delay: 80ms">
+              <h2 class="manifesto__statement">
+                Most note apps are filing cabinets. Sonder is
+                <span class="serif-italic">a conversation with your past self.</span>
+              </h2>
+
+              <div class="manifesto__cols">
+                <p>
+                  Folders ask you to decide what something is before you understand it. Tags ask you
+                  to remember your own system. Both break the moment you are tired, busy or thinking
+                  faster than you can file.
+                </p>
+                <p>
+                  So we removed the filing. Write in whatever shape the thought arrives. Sonder reads
+                  it, connects it and keeps it close — until the day you need it again and simply ask.
+                </p>
+              </div>
+
+              <p class="manifesto__sig">The Sonder studio — Lisbon &amp; Tbilisi</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ chapters ============================ -->
+      <section class="chapters" id="method">
+        <div class="container">
+          <h2 class="sr-only">How Sonder works</h2>
+
+          <div class="chapters__grid">
+            <div class="chapters__aside">
+              <p class="eyebrow" data-reveal>How it works</p>
+
+              <div class="chapters__index" data-reveal style="--reveal-delay: 60ms" aria-hidden="true">
+                <span class="chapters__num" data-chapter-num>01</span>
+                <span class="chapters__total">/ 03</span>
+              </div>
+
+              <nav class="chapters__tabs" aria-label="Chapters" data-reveal style="--reveal-delay: 120ms">
+                <a href="#chapter-1" data-chapter-link="1" aria-current="true"><span>01</span> Ask, don’t search.</a>
+                <a href="#chapter-2" data-chapter-link="2"><span>02</span> Links that make themselves.</a>
+                <a href="#chapter-3" data-chapter-link="3"><span>03</span> Quiet by design.</a>
+              </nav>
+            </div>
+
+            <div class="chapters__body">
+              <article class="chapter" id="chapter-1" data-chapter>
+                <p class="chapter__num">Chapter 01</p>
+                <h3 class="chapter__title">Ask, don’t search.</h3>
+                <p class="chapter__lead">
+                  Type the question you actually have. Sonder reads across notes, links, voice memos
+                  and half-finished lists — then shows exactly where the answer came from.
+                </p>
+
+                <div class="chapter__visual" data-reveal>
+                  <div class="chat-mock card">
+                    <div class="chat-mock__head">
+                      <span>Ask Sonder</span>
+                      <span class="chip">⌘ K</span>
+                    </div>
+                    <p class="chat-mock__q">What did we decide about the pricing page?</p>
+                    <div class="chat-mock__a">
+                      <p>
+                        Ship the single-plan version. Two tiers tested worse with solo users — and
+                        the annual toggle confused everyone.
+                      </p>
+                      <div class="chat-mock__sources">
+                        <span>Pricing crit · 14 Feb</span>
+                        <span>#design · Slack</span>
+                        <span>Voice memo · 0:42</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="chapter" id="chapter-2" data-chapter>
+                <p class="chapter__num">Chapter 02</p>
+                <h3 class="chapter__title">Links that make themselves.</h3>
+                <p class="chapter__lead">
+                  Every name, book and idea you mention becomes a thread. A quiet graph grows in the
+                  background — no folders, no tagging rituals, no maintenance.
+                </p>
+
+                <div class="chapter__visual" data-reveal>
+                  <div class="links-mock card">
+                    <svg viewBox="0 0 540 290" role="img" aria-label="A small graph of linked notes: Attention connects to Deep work, The Shallows, Feb 14 and a reading list.">
+                      <defs>
+                        <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+                          <circle cx="1.4" cy="1.4" r="1.1" fill="#d8cfbd" />
+                        </pattern>
+                      </defs>
+                      <rect width="540" height="290" fill="url(#dots)" opacity="0.55" />
+
+                      <g fill="none" stroke="#b7ab96" stroke-width="1.1">
+                        <path d="M270 150 C 210 130, 170 105, 122 92" />
+                        <path d="M270 150 C 335 128, 372 104, 414 92" />
+                        <path d="M270 150 C 340 168, 384 192, 424 212" />
+                        <path d="M270 150 C 205 168, 166 192, 124 212" />
+                        <path d="M122 92 C 210 62, 330 62, 414 92" stroke-dasharray="3 5" opacity="0.7" />
+                      </g>
+
+                      <g font-family="Fraunces, Georgia, serif" font-size="17" fill="#3e372e">
+                        <g>
+                          <circle cx="122" cy="92" r="4" fill="#5c6844" />
+                          <text x="122" y="70" text-anchor="middle">Deep work</text>
+                        </g>
+                        <g>
+                          <circle cx="414" cy="92" r="4" fill="#5c6844" />
+                          <text x="414" y="70" text-anchor="middle">The Shallows</text>
+                        </g>
+                        <g>
+                          <circle cx="424" cy="212" r="4" fill="#5c6844" />
+                          <text x="424" y="236" text-anchor="middle">Feb 14</text>
+                        </g>
+                        <g>
+                          <circle cx="124" cy="212" r="4" fill="#5c6844" />
+                          <text x="124" y="236" text-anchor="middle">Reading list</text>
+                        </g>
+                      </g>
+
+                      <g>
+                        <circle cx="270" cy="150" r="20" fill="#f2dcd0" />
+                        <circle cx="270" cy="150" r="5" fill="#bf431c" />
+                        <text x="270" y="188" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="18" fill="#191512">Attention</text>
+                      </g>
+                    </svg>
+                    <div class="links-mock__caption">
+                      <span>4 backlinks · 2 unread threads</span>
+                      <span>last touched 12 min ago</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="chapter" id="chapter-3" data-chapter>
+                <p class="chapter__num">Chapter 03</p>
+                <h3 class="chapter__title">Quiet by design.</h3>
+                <p class="chapter__lead">
+                  One page, one thought. Switch to Focus mode and the interface steps out of the way.
+                  No badges, no streaks, no guilt — just the words and the room around them.
+                </p>
+
+                <div class="chapter__visual" data-reveal>
+                  <div class="quiet" data-quiet>
+                    <div class="quiet__bar">
+                      <div class="quiet__mode" role="group" aria-label="Writing mode">
+                        <button type="button" data-quiet-mode="comfort" aria-pressed="true">Comfort</button>
+                        <button type="button" data-quiet-mode="focus" aria-pressed="false">Focus</button>
+                      </div>
+                      <span class="quiet__hint">⌘ . to switch</span>
+                    </div>
+                    <div class="quiet__body">
+                      <div class="quiet__side" aria-hidden="true">
+                        <span>FEB 14</span>
+                        <span>attention</span>
+                        <span>work</span>
+                        <span>reading</span>
+                        <span>+ 6 notes</span>
+                      </div>
+                      <div class="quiet__page">
+                        <p>
+                          Attention is not a resource to be spent. It is the shape of what we
+                          choose to notice.
+                        </p>
+                        <small>1,204 words · draft</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ spread ============================ -->
+      <section class="spread">
+        <div class="container">
+          <div class="spread__head" data-reveal>
+            <p class="eyebrow">Field notes / vol. 04</p>
+            <h2 class="spread__title">A page from someone’s <span class="serif-italic">Sonder</span>.</h2>
+            <p class="spread__lead">
+              This is what a note looks like after a month of living with it: the original thought,
+              the things it quietly collected, and the context you would otherwise have lost.
+            </p>
+          </div>
+
+          <div class="spread__book" data-reveal style="--reveal-delay: 100ms">
+            <div class="spread__page spread__page--left">
+              <p class="note__date">Feb 14 · 09:41</p>
+              <h3 class="note__title">On attention</h3>
+              <div class="note__text">
+                <p>
+                  I keep mistaking notification for interest. The difference is whether I chose to
+                  look. One feels like curiosity; the other feels like being pulled by the sleeve.
+                </p>
+                <p>
+                  The walk home was the most useful part of the day. No screen, no queue of small
+                  decisions. Just the street and one sentence arranging itself.
+                </p>
+                <p>
+                  <em>Write it down before it asks to be understood.</em> The understanding can wait
+                  until Sunday.
+                </p>
+              </div>
+              <div class="note__tags">
+                <span>#attention</span>
+                <span>#work</span>
+                <span>#walking</span>
+              </div>
+            </div>
+
+            <div class="spread__page spread__page--right">
+              <div class="annotations">
+                <div class="annotation annotation--accent">
+                  <span class="annotation__label">Auto-linked</span>
+                  <p>“the shallows” → 4 notes, 1 book, 1 highlight from page 42.</p>
+                </div>
+
+                <div class="annotation">
+                  <span class="annotation__label">Voice note · 0:42</span>
+                  <p>Recorded on the walk home. Transcribed, searchable, still sounds like you.</p>
+                </div>
+
+                <div class="annotation">
+                  <span class="annotation__label">From the margin</span>
+                  <p>“Attention is the rarest form of generosity.” — saved from p. 42.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="spread__caption">
+            <span>A real note, rendered near actual size — minus the parts that are nobody’s business.</span>
+            <span>Set in Fraunces · 12 / 18</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ reviews ============================ -->
+      <section class="reviews" id="reviews">
+        <div class="container">
+          <div class="reviews__head" data-reveal>
+            <p class="eyebrow">Reviews</p>
+            <h2>Loved by people who write things down.</h2>
+            <div class="reviews__score">
+              <span class="reviews__stars" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9 2.9-6Z" /></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9 2.9-6Z" /></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9 2.9-6Z" /></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9 2.9-6Z" /></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.6 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9 2.9-6Z" /></svg>
+              </span>
+              <span>4.9 out of 5 · 12,480 reviews</span>
+            </div>
+          </div>
+
+          <div class="reviews__grid">
+            <figure class="review" data-reveal>
+              <blockquote class="review__quote">
+                “I stopped keeping a notes app and started keeping a second brain. The ask bar is the
+                whole trick — it finds the thought I forgot I had.”
+              </blockquote>
+              <figcaption class="review__author">
+                <span class="review__avatar" aria-hidden="true">MC</span>
+                <span><strong>Mara Chen</strong>Product designer, Halcyon</span>
+              </figcaption>
+            </figure>
+
+            <figure class="review" data-reveal style="--reveal-delay: 90ms">
+              <blockquote class="review__quote">
+                “The first app that doesn’t make me feel behind. No streaks, no red dots, no guilt.
+                Just my own words, waiting until I need them.”
+              </blockquote>
+              <figcaption class="review__author">
+                <span class="review__avatar" aria-hidden="true">DO</span>
+                <span><strong>Daniel Okafor</strong>Writer &amp; editor</span>
+              </figcaption>
+            </figure>
+
+            <figure class="review" data-reveal style="--reveal-delay: 180ms">
+              <blockquote class="review__quote">
+                “Our research team lives in Sonder now. Interview notes, synthesis, the messy middle —
+                all connected without a single folder.”
+              </blockquote>
+              <figcaption class="review__author">
+                <span class="review__avatar" aria-hidden="true">PN</span>
+                <span><strong>Priya Natarajan</strong>Research lead, Fieldwork</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ plan ============================ -->
+      <section class="plan" id="pricing">
+        <div class="container">
+          <div class="plan__box" data-reveal>
+            <span class="plan__label">Single plan</span>
+
+            <div class="plan__intro">
+              <p class="eyebrow">The only plan</p>
+              <h2 class="plan__title">One plan. No tiers.</h2>
+              <div class="plan__price">
+                <span class="plan__amount">$4</span>
+                <span class="plan__per">USD / month<br />billed yearly</span>
+              </div>
+              <p class="plan__note">
+                Two months free compared with monthly. Cancel from settings in two taps — no email,
+                no retention maze.
+              </p>
+              <p class="plan__kicker">Priced like a notebook,<br />not like a platform.</p>
+            </div>
+
+            <div class="plan__features">
+              <ul class="plan__list">
+                <li>Unlimited notes, links &amp; voice memos</li>
+                <li>Ask across everything, in any language</li>
+                <li>iOS, macOS &amp; web — always in sync</li>
+                <li>End-to-end encrypted sync</li>
+                <li>Export everything as Markdown, any time</li>
+                <li>14 days free, then $4 a month</li>
+              </ul>
+
+              <div class="plan__cta">
+                <a class="btn btn--accent btn--lg" href="#pricing">
+                  Start 14 days free
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+                <p class="plan__fine">No card required · Cancel anytime · Your notes stay yours</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ cta ============================ -->
+      <section class="cta">
+        <div class="container cta__inner">
+          <p class="eyebrow" data-reveal>Begin anywhere</p>
+          <h2 class="cta__title" data-reveal style="--reveal-delay: 60ms">
+            Start with <span class="serif-italic">one thought</span>.
+          </h2>
+          <p class="cta__lead" data-reveal style="--reveal-delay: 120ms">
+            The next sentence you almost didn’t write is probably the one worth keeping. Sonder is
+            waiting, quietly.
+          </p>
+
+          <div class="cta__actions" data-reveal style="--reveal-delay: 180ms">
+            <div class="stores">
+              <a class="store" href="#pricing">
+                <svg class="store__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <rect x="6.5" y="2.5" width="11" height="19" rx="2.5" />
+                  <path d="M10.5 5.5h3" stroke-linecap="round" />
+                  <path d="M10 18.5h4" stroke-linecap="round" />
+                </svg>
+                <span class="store__text">
+                  <span class="store__small">Download for</span>
+                  <span class="store__big">iPhone &amp; iPad</span>
+                </span>
+              </a>
+              <a class="store" href="#pricing">
+                <svg class="store__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M7.4 4.2 18.6 11c.7.4.7 1.6 0 2L7.4 19.8c-.7.4-1.6-.1-1.6-.9V5.1c0-.8.9-1.3 1.6-.9Z" />
+                </svg>
+                <span class="store__text">
+                  <span class="store__small">Get it on</span>
+                  <span class="store__big">Google Play</span>
+                </span>
+              </a>
+            </div>
+            <a class="text-link" href="#method">Take the tour</a>
+          </div>
+
+          <p class="cta__fine" data-reveal style="--reveal-delay: 220ms">
+            Free for 14 days. Then $4/month. Yours to export, always.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============================ footer ============================ -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__top">
+          <div class="site-footer__brand">
+            <a class="wordmark" href="#top" aria-label="Sonder — home">Sonder<span class="wordmark__mark">®</span></a>
+            <p>
+              A quieter place for everything you mean to remember. A fictional product, designed and
+              built as a front-end study.
+            </p>
+          </div>
+
+          <div class="site-footer__news">
+            <h2>A letter, once a month.</h2>
+            <p>Notes on attention, tools and craft. No launches, no growth hacks.</p>
+            <form class="subscribe" data-subscribe novalidate>
+              <label class="sr-only" for="news-email">Email address</label>
+              <input id="news-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
+              <button class="btn btn--ink" type="submit">Subscribe</button>
+              <p class="subscribe__status" data-subscribe-status role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+
+        <div class="site-footer__cols">
+          <div class="site-footer__col">
+            <h3>Product</h3>
+            <a href="#app">The app</a>
+            <a href="#method">Method</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#reviews">Reviews</a>
+          </div>
+          <div class="site-footer__col">
+            <h3>Company</h3>
+            <a href="#top">About</a>
+            <a href="#top">Journal</a>
+            <a href="#top">Press kit</a>
+            <a href="#top">Contact</a>
+          </div>
+          <div class="site-footer__col">
+            <h3>Elsewhere</h3>
+            <a href="#top">Are.na</a>
+            <a href="#top">Mastodon</a>
+            <a href="#top">GitHub</a>
+            <a href="#top">RSS</a>
+          </div>
+        </div>
+
+        <div class="site-footer__bottom">
+          <p>© <span data-year>2026</span> Sonder Studio. Fictional product, real code.</p>
+          <p>Set in Fraunces &amp; Inter · Built with vanilla HTML, CSS &amp; JS</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
